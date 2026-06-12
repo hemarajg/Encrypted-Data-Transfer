@@ -1,0 +1,22 @@
+README.md
+  s_20119f307206e1::t_ad3d4b59c1a240 116
+  s_20119f307206e1::t_2b956f4db15887 1-74,76-81,83-115,117-145
+  s_20119f307206e1::t_78736aa4e89a9f 75
+  s_20119f307206e1::t_7960b4cd884c5b 82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "51942bb720b97e677e90412b6178f3a31d9b7607",
+  "prompts": {},
+  "sessions": {
+    "s_20119f307206e1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ce11daed-c06e-4a81-9a36-440233fb6b30",
+        "model": "composer-2.5"
+      },
+      "human_author": "hgajaraj%40freshworks.com <147147%40raJ>"
+    }
+  }
+}
